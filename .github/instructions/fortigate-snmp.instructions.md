@@ -9,6 +9,7 @@ applyTo: "ansible/backup/*/snmp/*.json"
 
 - Read the target VDOM's SNMP user JSON, paired capture, documentation, and the role's minimal-key filter and importer.
 - Distinguish SNMP query access, trap status, notification hosts, event selection, and firewall-wide SNMP agent settings. Do not infer one from another.
+- When replacing an SNMP user, preserve its event selection and query and trap settings unless a change is requested. Confirm the intended notification host separately; do not assume omitted fields are disabled.
 - Check whether the requested agent setting is represented by a minimal JSON area; do not invent an SNMP agent JSON file when the project only manages the user entry.
 
 ## Check Notification And Secret Dependencies
