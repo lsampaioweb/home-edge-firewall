@@ -1,8 +1,9 @@
+```text
 01 - config log syslogd setting
   status              : enable
-  server              : grafana.lan.home
+  server              : stg-telemetry-01.lan.home
   mode                : udp
-  port                : 514
+  port                : 1514
   facility            : local7
   source-ip           : 10.1.55.14
   format              : default
@@ -20,3 +21,4 @@
   anomaly             : enable
   voip                : enable
   free-style:
+```

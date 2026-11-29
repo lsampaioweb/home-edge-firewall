@@ -2,8 +2,8 @@
   "facility": "local7",
   "format": "default",
   "mode": "udp",
-  "port": 514,
-  "server": "grafana.lan.home",
+  "port": 1514,
+  "server": "stg-telemetry-01.lan.home",
   "source-ip": "10.1.55.14",
   "status": "enable"
 }
