@@ -1,0 +1,35 @@
+{
+  "action": "accept",
+  "comments": "Ansible",
+  "dstaddr": [
+    {
+      "name": "vs-database-subnet"
+    }
+  ],
+  "dstintf": [
+    {
+      "name": "zone-staging"
+    }
+  ],
+  "logtraffic": "all",
+  "name": "Staging-Monitor-To-PostgreSQL",
+  "nat": "disable",
+  "policyid": 50,
+  "schedule": "always",
+  "service": [
+    {
+      "name": "PostgreSQL"
+    }
+  ],
+  "srcaddr": [
+    {
+      "name": "vs-monitor-subnet"
+    }
+  ],
+  "srcintf": [
+    {
+      "name": "zone-staging"
+    }
+  ],
+  "status": "enable"
+}

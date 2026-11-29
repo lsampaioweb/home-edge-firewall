@@ -1,0 +1,35 @@
+{
+  "action": "accept",
+  "comments": "Ansible",
+  "dstaddr": [
+    {
+      "name": "vs-monitor-subnet"
+    }
+  ],
+  "dstintf": [
+    {
+      "name": "zone-staging"
+    }
+  ],
+  "logtraffic": "all",
+  "name": "Staging-Database-To-Prometheus",
+  "nat": "disable",
+  "policyid": 48,
+  "schedule": "always",
+  "service": [
+    {
+      "name": "Prometheus-HTTP"
+    }
+  ],
+  "srcaddr": [
+    {
+      "name": "vs-database-subnet"
+    }
+  ],
+  "srcintf": [
+    {
+      "name": "zone-staging"
+    }
+  ],
+  "status": "enable"
+}
