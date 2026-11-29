@@ -16,6 +16,33 @@
     },
     {
       "name": "vs-template-subnet"
+    },
+    {
+      "name": "vs-jumpsrv-subnet"
+    },
+    {
+      "name": "vs-ldap-subnet"
+    },
+    {
+      "name": "vs-mgmt-subnet"
+    },
+    {
+      "name": "vs-monitor-subnet"
+    },
+    {
+      "name": "vs-proxy-subnet"
+    },
+    {
+      "name": "vs-cicd-subnet"
+    },
+    {
+      "name": "vs-database-subnet"
+    },
+    {
+      "name": "vs-kubernetes-subnet"
+    },
+    {
+      "name": "vs-security-subnet"
     }
   ],
   "dstintf": [
