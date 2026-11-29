@@ -1,5 +1,6 @@
 # Project Guidance
 
+- When a mistake is identified, determine its cause and assess whether a reusable instruction or safeguard should be improved; make changes only within the approved scope.
 - When changing a file, add an empty line at the end only if one is not already present.
 - For FortiGate configuration requests, identify and read every matching topic contract in `instructions/` before editing. Search the target VDOM's minimal JSON definitions and relevant documentation for dependencies; do not assume the requested file is the only affected configuration.
 - Treat minimal `*.json` files as desired configuration and `.bkp` files as captured device configuration. Do not fabricate backups or run live imports unless requested.
