@@ -8,7 +8,9 @@ applyTo: "ansible/backup/*/firewall_address/*.json,ansible/backup/*/services/**/
 ## Establish The Baseline
 
 - Identify the target VDOM and configuration type, then read the current definition and comparable peer configurations.
-- For staging-to-staging firewall policies, prefix the policy name with `Staging-` and the filename after its numeric ID with `staging-`, unless the user requests otherwise. Follow comparable policy names for other flows and verify uniqueness within the target VDOM.
+- For staging- and production-origin firewall policies, prefix the policy name with `Staging-` or `Production-` and the filename after its numeric ID with `staging-` or `production-`, respectively, unless the user requests otherwise.
+- For home-to-staging and home-to-production firewall policies, prefix the policy name with `Home-To-Staging-` or `Home-To-Production-` and the filename after its numeric ID with `home-to-staging-` or `home-to-production-`, respectively, unless the user requests otherwise.
+- Follow comparable policy names for other flows and verify uniqueness within the target VDOM.
 - Search the target VDOM's minimal JSON definitions for references to every object being renamed or removed.
 - Compare relevant documentation with current minimal JSON. Report conflicts and do not silently copy stale documented values.
 - For VLAN-related address or policy changes, also read the [VLAN configuration contract](fortigate-vlan.instructions.md).
