@@ -12,7 +12,7 @@
     }
   ],
   "logtraffic": "all",
-  "name": "PVE-Stg-To-Installer-Assistant",
+  "name": "Staging-PVE-To-Installer-Assistant",
   "nat": "disable",
   "policyid": 36,
   "schedule": "always",

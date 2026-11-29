@@ -1,24 +1,27 @@
 {
   "action": "accept",
-  "comments": "Ansible",
+  "comments": "",
   "dstaddr": [
     {
-      "name": "int-loopback address"
+      "name": "all"
     }
   ],
   "dstintf": [
     {
-      "name": "INT-loopback"
+      "name": "SD-WAN"
     }
   ],
   "logtraffic": "all",
-  "name": "Telemetry-To-Firewall-SNMP",
+  "name": "Staging-Monitor-To-Internet",
   "nat": "disable",
-  "policyid": 47,
+  "policyid": 42,
   "schedule": "always",
   "service": [
     {
-      "name": "SNMP"
+      "name": "HTTP"
+    },
+    {
+      "name": "HTTPS"
     }
   ],
   "srcaddr": [

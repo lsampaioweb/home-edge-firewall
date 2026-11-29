@@ -1,8 +1,8 @@
 ```text
-Name                : Database-To-Internet
+Name                : Staging-Template-To-Internet
 Incoming Interface  : zone-staging
 Outgoing Interface  : SD-WAN
-Source              : vs-database-subnet
+Source              : vs-template-subnet
 Destination         : all
 Schedule            : always
 Service             : HTTP, HTTPS, PING

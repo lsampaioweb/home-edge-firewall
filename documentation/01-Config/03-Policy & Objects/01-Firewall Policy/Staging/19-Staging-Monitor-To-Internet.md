@@ -1,11 +1,11 @@
 ```text
-Name                : Telemetry-To-Firewall-SNMP
+Name                : Staging-Monitor-To-Internet
 Incoming Interface  : zone-staging
-Outgoing Interface  : INT-loopback
+Outgoing Interface  : SD-WAN
 Source              : vs-monitor-subnet
-Destination         : int-loopback address
+Destination         : all
 Schedule            : always
-Service             : SNMP
+Service             : HTTP, HTTPS
 Action              : ACCEPT
 
 Firewall/Network Options

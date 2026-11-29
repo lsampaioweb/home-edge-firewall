@@ -12,7 +12,7 @@
     }
   ],
   "logtraffic": "all",
-  "name": "Template-To-Internet",
+  "name": "Staging-Template-To-Internet",
   "nat": "disable",
   "policyid": 39,
   "schedule": "always",

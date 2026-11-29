@@ -12,9 +12,9 @@
     }
   ],
   "logtraffic": "all",
-  "name": "Monitor-To-Internet",
+  "name": "Staging-Database-To-Internet",
   "nat": "disable",
-  "policyid": 42,
+  "policyid": 40,
   "schedule": "always",
   "service": [
     {
@@ -22,11 +22,14 @@
     },
     {
       "name": "HTTPS"
+    },
+    {
+      "name": "PING"
     }
   ],
   "srcaddr": [
     {
-      "name": "vs-monitor-subnet"
+      "name": "vs-database-subnet"
     }
   ],
   "srcintf": [

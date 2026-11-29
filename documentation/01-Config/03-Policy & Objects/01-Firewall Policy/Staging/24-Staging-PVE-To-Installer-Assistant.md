@@ -1,11 +1,11 @@
 ```text
-Name                : Template-To-Internet
+Name                : Staging-PVE-To-Installer-Assistant
 Incoming Interface  : zone-staging
-Outgoing Interface  : SD-WAN
-Source              : vs-template-subnet
-Destination         : all
+Outgoing Interface  : zone-home
+Source              : SS-S-CLSTR address, vs-mgmt-subnet
+Destination         : notebook-luciano-ip
 Schedule            : always
-Service             : HTTP, HTTPS, PING
+Service             : SpringBoot-HTTP
 Action              : ACCEPT
 
 Firewall/Network Options

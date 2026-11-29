@@ -1,11 +1,11 @@
 ```text
-Name                : Monitor-To-Internet
+Name                : Staging-Database-To-Internet
 Incoming Interface  : zone-staging
 Outgoing Interface  : SD-WAN
-Source              : vs-monitor-subnet
+Source              : vs-database-subnet
 Destination         : all
 Schedule            : always
-Service             : HTTP, HTTPS
+Service             : HTTP, HTTPS, PING
 Action              : ACCEPT
 
 Firewall/Network Options

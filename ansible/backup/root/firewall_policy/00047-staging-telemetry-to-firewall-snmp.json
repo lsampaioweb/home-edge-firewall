@@ -1,35 +1,29 @@
 {
   "action": "accept",
-  "comments": "",
+  "comments": "Ansible",
   "dstaddr": [
     {
-      "name": "all"
+      "name": "int-loopback address"
     }
   ],
   "dstintf": [
     {
-      "name": "SD-WAN"
+      "name": "INT-loopback"
     }
   ],
   "logtraffic": "all",
-  "name": "Database-To-Internet",
+  "name": "Staging-Telemetry-To-Firewall-SNMP",
   "nat": "disable",
-  "policyid": 40,
+  "policyid": 47,
   "schedule": "always",
   "service": [
     {
-      "name": "HTTP"
-    },
-    {
-      "name": "HTTPS"
-    },
-    {
-      "name": "PING"
+      "name": "SNMP"
     }
   ],
   "srcaddr": [
     {
-      "name": "vs-database-subnet"
+      "name": "vs-monitor-subnet"
     }
   ],
   "srcintf": [

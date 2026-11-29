@@ -3,38 +3,44 @@
   "comments": "",
   "dstaddr": [
     {
-      "name": "all"
+      "name": "vs-mgmt-subnet"
+    },
+    {
+      "name": "SS-S-CLSTR address"
     }
   ],
   "dstintf": [
     {
-      "name": "SD-WAN"
+      "name": "zone-staging"
     }
   ],
   "logtraffic": "all",
-  "name": "JumpServer-To-Internet",
+  "name": "Home-To-Staging-PVE",
   "nat": "disable",
-  "policyid": 41,
+  "policyid": 35,
   "schedule": "always",
   "service": [
     {
-      "name": "HTTP"
+      "name": "PING"
+    },
+    {
+      "name": "SSH"
     },
     {
       "name": "HTTPS"
     },
     {
-      "name": "PING"
+      "name": "Proxmox-Server"
     }
   ],
   "srcaddr": [
     {
-      "name": "vs-jumpsrv-subnet"
+      "name": "LAG-Home address"
     }
   ],
   "srcintf": [
     {
-      "name": "zone-staging"
+      "name": "zone-home"
     }
   ],
   "status": "enable"

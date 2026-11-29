@@ -1,11 +1,11 @@
 ```text
-Name                : JumpServer-To-Internet
+Name                : Staging-Telemetry-To-Firewall-SNMP
 Incoming Interface  : zone-staging
-Outgoing Interface  : SD-WAN
-Source              : vs-jumpsrv-subnet
-Destination         : all
+Outgoing Interface  : INT-loopback
+Source              : vs-monitor-subnet
+Destination         : int-loopback address
 Schedule            : always
-Service             : HTTP, HTTPS, PING
+Service             : SNMP
 Action              : ACCEPT
 
 Firewall/Network Options
