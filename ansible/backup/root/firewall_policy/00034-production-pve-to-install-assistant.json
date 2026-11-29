@@ -12,7 +12,7 @@
     }
   ],
   "logtraffic": "all",
-  "name": "PVE-Prd-To-Installer-Assistant",
+  "name": "Production-PVE-To-Install-Assistant",
   "nat": "disable",
   "policyid": 34,
   "schedule": "always",

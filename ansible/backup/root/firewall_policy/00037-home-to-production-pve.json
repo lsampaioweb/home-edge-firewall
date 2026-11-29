@@ -15,7 +15,7 @@
     }
   ],
   "logtraffic": "all",
-  "name": "Home-To-PVE-Prd",
+  "name": "Home-To-Production-PVE",
   "nat": "disable",
   "policyid": 37,
   "schedule": "always",
