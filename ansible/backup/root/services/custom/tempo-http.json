@@ -1,0 +1,9 @@
+{
+  "category": "Network Services",
+  "comment": "Ansible",
+  "name": "Tempo-HTTP",
+  "protocol": "TCP/UDP/SCTP",
+  "sctp-portrange": "",
+  "tcp-portrange": "3200",
+  "udp-portrange": ""
+}

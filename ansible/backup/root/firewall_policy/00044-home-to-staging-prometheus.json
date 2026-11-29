@@ -1,0 +1,35 @@
+{
+  "action": "accept",
+  "comments": "Ansible",
+  "dstaddr": [
+    {
+      "name": "vs-monitor-subnet"
+    }
+  ],
+  "dstintf": [
+    {
+      "name": "zone-staging"
+    }
+  ],
+  "logtraffic": "all",
+  "name": "Home-To-Staging-Prometheus",
+  "nat": "disable",
+  "policyid": 44,
+  "schedule": "always",
+  "service": [
+    {
+      "name": "Prometheus-HTTP"
+    }
+  ],
+  "srcaddr": [
+    {
+      "name": "LAG-Home address"
+    }
+  ],
+  "srcintf": [
+    {
+      "name": "zone-home"
+    }
+  ],
+  "status": "enable"
+}

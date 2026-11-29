@@ -1,0 +1,35 @@
+{
+  "action": "accept",
+  "comments": "Ansible",
+  "dstaddr": [
+    {
+      "name": "int-loopback address"
+    }
+  ],
+  "dstintf": [
+    {
+      "name": "INT-loopback"
+    }
+  ],
+  "logtraffic": "all",
+  "name": "Telemetry-To-Firewall-SNMP",
+  "nat": "disable",
+  "policyid": 47,
+  "schedule": "always",
+  "service": [
+    {
+      "name": "SNMP"
+    }
+  ],
+  "srcaddr": [
+    {
+      "name": "vs-monitor-subnet"
+    }
+  ],
+  "srcintf": [
+    {
+      "name": "zone-staging"
+    }
+  ],
+  "status": "enable"
+}

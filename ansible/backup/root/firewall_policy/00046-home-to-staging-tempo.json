@@ -1,0 +1,35 @@
+{
+  "action": "accept",
+  "comments": "Ansible",
+  "dstaddr": [
+    {
+      "name": "vs-monitor-subnet"
+    }
+  ],
+  "dstintf": [
+    {
+      "name": "zone-staging"
+    }
+  ],
+  "logtraffic": "all",
+  "name": "Home-To-Staging-Tempo",
+  "nat": "disable",
+  "policyid": 46,
+  "schedule": "always",
+  "service": [
+    {
+      "name": "Tempo-HTTP"
+    }
+  ],
+  "srcaddr": [
+    {
+      "name": "LAG-Home address"
+    }
+  ],
+  "srcintf": [
+    {
+      "name": "zone-home"
+    }
+  ],
+  "status": "enable"
+}
