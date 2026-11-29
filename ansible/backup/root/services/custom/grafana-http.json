@@ -1,0 +1,9 @@
+{
+  "category": "Network Services",
+  "comment": "Ansible",
+  "name": "Grafana-HTTP",
+  "protocol": "TCP/UDP/SCTP",
+  "sctp-portrange": "",
+  "tcp-portrange": "3000",
+  "udp-portrange": ""
+}

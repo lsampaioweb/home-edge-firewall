@@ -22,6 +22,9 @@
     },
     {
       "name": "SSH"
+    },
+    {
+      "name": "Grafana-HTTP"
     }
   ],
   "srcaddr": [
