@@ -1,5 +1,5 @@
 ```text
-Name                : Staging-Telemetry-To-Firewall-SNMP
+Name                : Staging-Monitor-To-Firewall-SNMP
 Incoming Interface  : zone-staging
 Outgoing Interface  : INT-loopback
 Source              : vs-monitor-subnet

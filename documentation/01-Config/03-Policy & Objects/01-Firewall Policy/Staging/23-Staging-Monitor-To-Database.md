@@ -1,5 +1,5 @@
 ```text
-Name                : Staging-Monitor-To-PostgreSQL
+Name                : Staging-Monitor-To-Database
 Incoming Interface  : zone-staging
 Outgoing Interface  : zone-staging
 Source              : vs-monitor-subnet

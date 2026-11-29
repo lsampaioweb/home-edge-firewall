@@ -3,22 +3,22 @@
   "comments": "Ansible",
   "dstaddr": [
     {
-      "name": "vs-database-subnet"
+      "name": "int-loopback address"
     }
   ],
   "dstintf": [
     {
-      "name": "zone-staging"
+      "name": "INT-loopback"
     }
   ],
   "logtraffic": "all",
-  "name": "Staging-Monitor-To-PostgreSQL",
+  "name": "Staging-Monitor-To-Firewall-SNMP",
   "nat": "disable",
-  "policyid": 50,
+  "policyid": 47,
   "schedule": "always",
   "service": [
     {
-      "name": "PostgreSQL"
+      "name": "SNMP"
     }
   ],
   "srcaddr": [
