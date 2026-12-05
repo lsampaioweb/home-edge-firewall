@@ -51,6 +51,12 @@ Paths below are relative to `ansible/backup/<vdom>/`.
 - Keep runtime playbook or role changes out of a VLAN data update unless the existing loader or backup filter cannot preserve the required configuration.
 - Backup playbooks regenerate both formats from device data; follow the [project backup safeguard](../copilot-instructions.md).
 
+## Plan Live Address Transitions
+
+- Before importing an interface IP change, compare the pre-change capture or live settings with the desired definitions and identify references to the old IP, including Syslog `source-ip`.
+- For each reference that can block an interface change, include its release, final restoration, verification, and service-interruption risk in the device-side migration plan.
+- Do not assume an interface-first import can apply a new IP while the device still holds a reference to the old IP.
+
 ## Validate Before Completion
 
 - Parse every added or modified JSON file with a structured JSON parser.
