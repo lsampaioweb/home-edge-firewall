@@ -1,16 +1,15 @@
+```text
 Interface:
-  Name          : VS-MGMT
+  Name          : VS-CICD
   Type          : VLAN
   VLAN Protocol : 802.1Q
-  Interface     : SS-S-CLSTR
-  VLAN ID       : 1110
+  Interface     : SS-S-VMS
+  VLAN ID       : 1175
   Role          : LAN
 
 Address:
   Addressing mode : Manual
-  IP/Netmask      : 10.1.10.14/255.255.255.240
-
-Create address object matching subnet: Checked
+  IP/Netmask      : 10.1.75.14/255.255.255.240
 
 Administrative Access:
   PING                        : Checked
@@ -18,7 +17,7 @@ Administrative Access:
 
 DHCP Server:
   DHCP status     : Enabled
-  Address range   : 10.1.10.1-10.1.10.13
+  Address range   : 10.1.75.1-10.1.75.13
   Netmask         : 255.255.255.240
   Default gateway : Same as Interface IP
   DNS server      : Same as Interface IP
@@ -28,16 +27,16 @@ Advanced:
   NTP server : Local
 
 Network:
-  Device detection                : Checked
-  Automatically authorize devices : Unchecked
-  Security mode                   : Unchecked
+  Device detection : Checked
+  Security mode    : Unchecked
 
 Miscellaneous:
   Status: Enabled
 
 CLI:
 config system dhcp server
-  edit x
+  edit 1175
     set domain "lan.home"
   next
 end
+```

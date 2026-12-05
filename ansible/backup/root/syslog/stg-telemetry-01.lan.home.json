@@ -4,6 +4,6 @@
   "mode": "udp",
   "port": 1514,
   "server": "stg-telemetry-01.lan.home",
-  "source-ip": "10.1.55.14",
+  "source-ip": "10.1.60.14",
   "status": "enable"
 }

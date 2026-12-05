@@ -10,7 +10,7 @@
   "estimated-downstream-bandwidth": 0,
   "estimated-upstream-bandwidth": 0,
   "interface": "SS-S-VMS",
-  "ip": "10.1.75.14 255.255.255.240",
+  "ip": "10.1.80.14 255.255.255.240",
   "lacp-mode": "active",
   "lldp-reception": "vdom",
   "lldp-transmission": "vdom",
@@ -24,5 +24,5 @@
   "status": "up",
   "type": "vlan",
   "vdom": "root",
-  "vlanid": 1175
+  "vlanid": 1180
 }

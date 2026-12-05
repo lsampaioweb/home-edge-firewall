@@ -1,15 +1,15 @@
 {
-  "default-gateway": "10.1.15.14",
+  "default-gateway": "10.1.80.14",
   "dns-service": "local",
   "domain": "lan.home",
-  "id": 1115,
-  "interface": "VS-CORE",
+  "id": 1180,
+  "interface": "VS-KUBERNETES",
   "ip-range": [
     {
-      "end_ip": "10.1.15.13",
+      "end_ip": "10.1.80.13",
       "id": 1,
       "lease_time": 0,
-      "start_ip": "10.1.15.1"
+      "start_ip": "10.1.80.1"
     }
   ],
   "netmask": "255.255.255.240",

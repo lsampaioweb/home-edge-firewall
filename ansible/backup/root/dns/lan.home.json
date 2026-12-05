@@ -86,7 +86,7 @@
       "canonical_name": "",
       "hostname": "stg-postgresql-01",
       "id": 11,
-      "ip": "10.1.65.1",
+      "ip": "10.1.70.1",
       "status": "enable",
       "type": "A"
     },
@@ -94,7 +94,7 @@
       "canonical_name": "",
       "hostname": "stg-postgresql-01",
       "id": 12,
-      "ip": "10.1.65.1",
+      "ip": "10.1.70.1",
       "status": "enable",
       "type": "PTR"
     },
@@ -102,7 +102,7 @@
       "canonical_name": "",
       "hostname": "stg-jumpserver-01",
       "id": 13,
-      "ip": "10.1.45.1",
+      "ip": "10.1.25.1",
       "status": "enable",
       "type": "A"
     },
@@ -110,7 +110,7 @@
       "canonical_name": "",
       "hostname": "stg-jumpserver-01",
       "id": 14,
-      "ip": "10.1.45.1",
+      "ip": "10.1.25.1",
       "status": "enable",
       "type": "PTR"
     },
@@ -118,7 +118,7 @@
       "canonical_name": "",
       "hostname": "stg-grafana-01",
       "id": 15,
-      "ip": "10.1.55.1",
+      "ip": "10.1.60.1",
       "status": "enable",
       "type": "A"
     },
@@ -126,7 +126,7 @@
       "canonical_name": "",
       "hostname": "stg-grafana-01",
       "id": 16,
-      "ip": "10.1.55.1",
+      "ip": "10.1.60.1",
       "status": "enable",
       "type": "PTR"
     },
@@ -134,7 +134,7 @@
       "canonical_name": "",
       "hostname": "stg-telemetry-01",
       "id": 17,
-      "ip": "10.1.55.2",
+      "ip": "10.1.60.2",
       "status": "enable",
       "type": "A"
     },
@@ -142,7 +142,7 @@
       "canonical_name": "",
       "hostname": "stg-telemetry-01",
       "id": 18,
-      "ip": "10.1.55.2",
+      "ip": "10.1.60.2",
       "status": "enable",
       "type": "PTR"
     }

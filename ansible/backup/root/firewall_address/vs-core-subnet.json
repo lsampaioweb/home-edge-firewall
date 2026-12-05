@@ -5,6 +5,6 @@
   "interface": "",
   "macaddr": [],
   "name": "vs-core-subnet",
-  "subnet": "10.1.15.0 255.255.255.240",
+  "subnet": "10.1.40.0 255.255.255.240",
   "type": "ipmask"
 }

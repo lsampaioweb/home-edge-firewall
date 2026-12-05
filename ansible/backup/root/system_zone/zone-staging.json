@@ -2,6 +2,12 @@
   "description": "Zone for Staging network",
   "interface": [
     {
+      "interface_name": "SS-S-CLSTR"
+    },
+    {
+      "interface_name": "VS-MGMT"
+    },
+    {
       "interface_name": "VS-BACKUP"
     },
     {
@@ -17,9 +23,6 @@
       "interface_name": "VS-LDBLANCER"
     },
     {
-      "interface_name": "VS-MGMT"
-    },
-    {
       "interface_name": "VS-MONITOR"
     },
     {
@@ -32,7 +35,7 @@
       "interface_name": "VS-TEMPLATE"
     },
     {
-      "interface_name": "SS-S-CLSTR"
+      "interface_name": "VS-TEMPLATE-D1"
     },
     {
       "interface_name": "VS-CICD"

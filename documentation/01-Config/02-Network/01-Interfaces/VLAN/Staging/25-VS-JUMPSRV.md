@@ -1,14 +1,15 @@
+```text
 Interface:
-  Name          : VS-LDAP
+  Name          : VS-JUMPSRV
   Type          : VLAN
   VLAN Protocol : 802.1Q
   Interface     : SS-S-VMS
-  VLAN ID       : 1120
+  VLAN ID       : 1125
   Role          : LAN
 
 Address:
   Addressing mode : Manual
-  IP/Netmask      : 10.1.20.14/255.255.255.240
+  IP/Netmask      : 10.1.25.14/255.255.255.240
 
 Create address object matching subnet: Checked
 
@@ -18,7 +19,7 @@ Administrative Access:
 
 DHCP Server:
   DHCP status     : Enabled
-  Address range   : 10.1.20.1-10.1.20.13
+  Address range   : 10.1.25.1-10.1.25.13
   Netmask         : 255.255.255.240
   Default gateway : Same as Interface IP
   DNS server      : Same as Interface IP
@@ -37,7 +38,8 @@ Miscellaneous:
 
 CLI:
 config system dhcp server
-  edit x
+  edit 1125
     set domain "lan.home"
   next
 end
+```

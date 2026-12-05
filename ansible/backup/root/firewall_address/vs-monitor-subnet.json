@@ -5,6 +5,6 @@
   "interface": "",
   "macaddr": [],
   "name": "vs-monitor-subnet",
-  "subnet": "10.1.55.0 255.255.255.240",
+  "subnet": "10.1.60.0 255.255.255.240",
   "type": "ipmask"
 }

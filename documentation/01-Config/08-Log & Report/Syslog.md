@@ -5,7 +5,7 @@
   mode                : udp
   port                : 1514
   facility            : local7
-  source-ip           : 10.1.55.14
+  source-ip           : 10.1.60.14
   format              : default
   priority            : default
   max-log-rate        : 0

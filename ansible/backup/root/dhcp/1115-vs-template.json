@@ -1,15 +1,15 @@
 {
-  "default-gateway": "10.1.55.14",
+  "default-gateway": "10.1.15.14",
   "dns-service": "local",
   "domain": "lan.home",
-  "id": 1155,
-  "interface": "VS-MONITOR",
+  "id": 1115,
+  "interface": "VS-TEMPLATE",
   "ip-range": [
     {
-      "end_ip": "10.1.55.13",
+      "end_ip": "10.1.15.13",
       "id": 1,
       "lease_time": 0,
-      "start_ip": "10.1.55.1"
+      "start_ip": "10.1.15.1"
     }
   ],
   "netmask": "255.255.255.240",
@@ -24,20 +24,8 @@
       "circuit_id_type": "string",
       "description": "",
       "id": 1,
-      "ip": "10.1.55.1",
-      "mac": "bc:17:22:1b:61:9f",
-      "remote_id": "",
-      "remote_id_type": "string",
-      "type": "mac"
-    },
-    {
-      "action": "reserved",
-      "circuit_id": "",
-      "circuit_id_type": "string",
-      "description": "",
-      "id": 2,
-      "ip": "10.1.55.2",
-      "mac": "bc:17:22:b8:34:d6",
+      "ip": "10.1.15.1",
+      "mac": "bc:17:22:08:c6:2b",
       "remote_id": "",
       "remote_id_type": "string",
       "type": "mac"

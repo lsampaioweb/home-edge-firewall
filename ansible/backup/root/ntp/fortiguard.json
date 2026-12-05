@@ -1,13 +1,16 @@
 {
   "interface": [
     {
-      "interface_name": "INT-loopback"
-    },
-    {
       "interface_name": "LAG-Home"
     },
     {
       "interface_name": "SS-S-CLSTR"
+    },
+    {
+      "interface_name": "VS-MGMT"
+    },
+    {
+      "interface_name": "INT-loopback"
     },
     {
       "interface_name": "VP-BACKUP"
@@ -55,9 +58,6 @@
       "interface_name": "VS-LDBLANCER"
     },
     {
-      "interface_name": "VS-MGMT"
-    },
-    {
       "interface_name": "VS-MONITOR"
     },
     {
@@ -68,6 +68,9 @@
     },
     {
       "interface_name": "VS-TEMPLATE"
+    },
+    {
+      "interface_name": "VS-TEMPLATE-D1"
     },
     {
       "interface_name": "LAG-Production"

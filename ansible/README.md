@@ -304,6 +304,10 @@ Preserve existing shared-list members, zone isolation, and referenced interface
 names. A VLAN ID does not establish its subnet or parent interface. Do not copy
 staging addressing into production.
 
+Before changing an interface IP, identify live references to its old address,
+including the Syslog `source-ip`. Release blocking references before importing
+the interface, then restore and verify their intended settings afterward.
+
 Apply the minimal definitions in dependency order:
 
 ```bash

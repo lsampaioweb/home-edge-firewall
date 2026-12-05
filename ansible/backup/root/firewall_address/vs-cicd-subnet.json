@@ -5,6 +5,6 @@
   "interface": "",
   "macaddr": [],
   "name": "vs-cicd-subnet",
-  "subnet": "10.1.70.0 255.255.255.240",
+  "subnet": "10.1.75.0 255.255.255.240",
   "type": "ipmask"
 }

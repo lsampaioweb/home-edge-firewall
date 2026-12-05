@@ -1,3 +1,4 @@
+```text
 DNS Service on Interface
   Edit DNS Service
     -
@@ -37,6 +38,11 @@ DNS Service on Interface
       DNS over HTTPS: Unchecked
     -
       Interface     : VS-TEMPLATE
+      Mode          : Recursive
+      DNS Filter    : Unchecked
+      DNS over HTTPS: Unchecked
+    -
+      Interface     : VS-TEMPLATE-D1
       Mode          : Recursive
       DNS Filter    : Unchecked
       DNS over HTTPS: Unchecked
@@ -151,3 +157,4 @@ DNS Database
     Contact Email Address   : lsampaio
     TTL (86400 seconds)     : 1 Day
     Authoritative           : Checked
+```

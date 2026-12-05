@@ -1,16 +1,15 @@
+```text
 Interface:
-  Name          : VS-REPOSITORY
+  Name          : VS-SECURITY
   Type          : VLAN
   VLAN Protocol : 802.1Q
   Interface     : SS-S-VMS
-  VLAN ID       : 1135
+  VLAN ID       : 1155
   Role          : LAN
 
 Address:
   Addressing mode : Manual
-  IP/Netmask      : 10.1.35.14/255.255.255.240
-
-Create address object matching subnet: Checked
+  IP/Netmask      : 10.1.55.14/255.255.255.240
 
 Administrative Access:
   PING                        : Checked
@@ -18,7 +17,7 @@ Administrative Access:
 
 DHCP Server:
   DHCP status     : Enabled
-  Address range   : 10.1.35.1-10.1.35.13
+  Address range   : 10.1.55.1-10.1.55.13
   Netmask         : 255.255.255.240
   Default gateway : Same as Interface IP
   DNS server      : Same as Interface IP
@@ -28,16 +27,16 @@ Advanced:
   NTP server : Local
 
 Network:
-  Device detection                : Checked
-  Automatically authorize devices : Unchecked
-  Security mode                   : Unchecked
+  Device detection : Checked
+  Security mode    : Unchecked
 
 Miscellaneous:
   Status: Enabled
 
 CLI:
 config system dhcp server
-  edit x
+  edit 1155
     set domain "lan.home"
   next
 end
+```
