@@ -5,7 +5,7 @@ Outgoing Interface  : zone-staging
 Source              : LAG-Home address
 Destination         : vs-monitor-subnet
 Schedule            : always
-Service             : PING, SSH
+Service             : PING, SSH, Grafana-HTTP
 Action              : ACCEPT
 
 Firewall/Network Options
