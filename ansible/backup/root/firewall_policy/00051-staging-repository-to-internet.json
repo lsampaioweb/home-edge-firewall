@@ -1,0 +1,38 @@
+{
+  "action": "accept",
+  "comments": "Ansible",
+  "dstaddr": [
+    {
+      "name": "all"
+    }
+  ],
+  "dstintf": [
+    {
+      "name": "SD-WAN"
+    }
+  ],
+  "logtraffic": "all",
+  "name": "Staging-Repository-To-Internet",
+  "nat": "disable",
+  "policyid": 51,
+  "schedule": "always",
+  "service": [
+    {
+      "name": "HTTP"
+    },
+    {
+      "name": "HTTPS"
+    }
+  ],
+  "srcaddr": [
+    {
+      "name": "vs-repositr-subnet"
+    }
+  ],
+  "srcintf": [
+    {
+      "name": "zone-staging"
+    }
+  ],
+  "status": "enable"
+}

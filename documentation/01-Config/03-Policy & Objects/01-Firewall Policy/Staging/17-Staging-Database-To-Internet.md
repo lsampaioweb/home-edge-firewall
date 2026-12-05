@@ -25,5 +25,5 @@ Security Profiles
 Logging Options
   Log Allowed Traffic : All Sessions
 
-Enable this policy: Checked
+Enable this policy: Unchecked
 ```

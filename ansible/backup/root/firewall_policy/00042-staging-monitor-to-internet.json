@@ -34,5 +34,5 @@
       "name": "zone-staging"
     }
   ],
-  "status": "enable"
+  "status": "disable"
 }
