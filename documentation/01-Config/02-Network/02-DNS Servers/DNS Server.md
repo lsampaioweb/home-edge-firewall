@@ -7,6 +7,11 @@ DNS Service on Interface
       DNS Filter    : Unchecked
       DNS over HTTPS: Unchecked
     -
+      Interface     : LAG-Gaming
+      Mode          : Recursive
+      DNS Filter    : Unchecked
+      DNS over HTTPS: Unchecked
+    -
       Interface     : VS-MGMT
       Mode          : Recursive
       DNS Filter    : Unchecked

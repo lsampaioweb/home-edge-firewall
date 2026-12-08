@@ -1,0 +1,21 @@
+Interface:
+  Name              : LAG-Gaming
+  Type              : Aggregate
+  Interface members : port2
+  LACP mode         : static
+  Role              : LAN
+  IP/Netmask        : 192.168.5.1/255.255.255.0
+  Administrative access : PING
+
+DHCP Server:
+  Address range   : 192.168.5.200-192.168.5.254
+  Default gateway : 192.168.5.1
+  DNS server      : Local, recursive
+  NTP server      : Local
+  Domain          : lan.home
+
+Firewall:
+  Zone              : zone-gaming, intra-zone traffic denied
+  Outbound policy   : Gaming-To-Internet, all services to SD-WAN
+  Central SNAT      : zone-gaming to wan1 and wan2
+  Other networks    : No Gaming-to-other-zone policy

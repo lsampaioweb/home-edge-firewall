@@ -1,0 +1,12 @@
+Policy
+  Incoming Interface  : Zone-Gaming
+  Outgoing Interface  : DigitalNET (wan1), Claro (wan2)
+  Source Address      : lag-gaming-subnet
+  Destination Address : all
+
+NAT
+  NAT : Checked
+    IP Pool Configuration : Use Outgoing Interface Address
+    Protocol              : any
+  Comments                : Gaming to Internet
+  Enable this Policy      : Checked
