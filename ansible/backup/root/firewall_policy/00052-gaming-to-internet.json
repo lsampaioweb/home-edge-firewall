@@ -1,0 +1,35 @@
+{
+  "action": "accept",
+  "comments": "Ansible",
+  "dstaddr": [
+    {
+      "name": "all"
+    }
+  ],
+  "dstintf": [
+    {
+      "name": "SD-WAN"
+    }
+  ],
+  "logtraffic": "all",
+  "name": "Gaming-To-Internet",
+  "nat": "disable",
+  "policyid": 52,
+  "schedule": "always",
+  "service": [
+    {
+      "name": "ALL"
+    }
+  ],
+  "srcaddr": [
+    {
+      "name": "lag-gaming-subnet"
+    }
+  ],
+  "srcintf": [
+    {
+      "name": "zone-gaming"
+    }
+  ],
+  "status": "enable"
+}

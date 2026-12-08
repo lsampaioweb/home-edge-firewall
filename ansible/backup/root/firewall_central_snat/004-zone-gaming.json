@@ -1,0 +1,31 @@
+{
+  "comments": "Gaming to Internet",
+  "dst-addr": [
+    {
+      "name": "all"
+    }
+  ],
+  "dstintf": [
+    {
+      "name": "wan1"
+    },
+    {
+      "name": "wan2"
+    }
+  ],
+  "nat": "enable",
+  "orig-addr": [
+    {
+      "name": "lag-gaming-subnet"
+    }
+  ],
+  "policyid": 4,
+  "protocol": 0,
+  "srcintf": [
+    {
+      "name": "zone-gaming"
+    }
+  ],
+  "status": "enable",
+  "type": "ipv4"
+}

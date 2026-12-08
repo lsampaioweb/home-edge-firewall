@@ -89,6 +89,9 @@
     },
     {
       "interface_name": "port11"
+    },
+    {
+      "interface_name": "LAG-Gaming"
     }
   ],
   "ntpsync": "enable",

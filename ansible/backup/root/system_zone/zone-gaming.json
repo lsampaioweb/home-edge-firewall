@@ -1,0 +1,10 @@
+{
+  "description": "Zone for Gaming network",
+  "interface": [
+    {
+      "interface_name": "LAG-Gaming"
+    }
+  ],
+  "intrazone": "deny",
+  "name": "zone-gaming"
+}

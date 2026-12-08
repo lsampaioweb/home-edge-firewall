@@ -1,0 +1,13 @@
+{
+  "associated-interface": "zone-gaming",
+  "color": 0,
+  "comment": "Ansible",
+  "interface": "",
+  "macaddr": [
+    {
+      "macaddr": "54:e6:fd:5b:d2:60"
+    }
+  ],
+  "name": "ps5",
+  "type": "mac"
+}

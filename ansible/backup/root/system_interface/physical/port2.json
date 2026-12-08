@@ -2,7 +2,7 @@
   "alias": "",
   "allowaccess": "",
   "defaultgw": "enable",
-  "description": "Unused - Zone-Unused",
+  "description": "LAG-Gaming member",
   "device-identification": "enable",
   "device-user-identification": "enable",
   "distance": 5,

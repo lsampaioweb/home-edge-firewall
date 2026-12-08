@@ -1,0 +1,35 @@
+{
+  "default-gateway": "192.168.5.1",
+  "dns-service": "local",
+  "domain": "lan.home",
+  "id": 4,
+  "interface": "LAG-Gaming",
+  "ip-range": [
+    {
+      "end_ip": "192.168.5.254",
+      "id": 1,
+      "lease_time": 0,
+      "start_ip": "192.168.5.200"
+    }
+  ],
+  "netmask": "255.255.255.0",
+  "ntp-server1": "0.0.0.0",
+  "ntp-server2": "0.0.0.0",
+  "ntp-server3": "0.0.0.0",
+  "ntp-service": "local",
+  "reserved-address": [
+    {
+      "action": "reserved",
+      "circuit_id": "",
+      "circuit_id_type": "string",
+      "description": "PS5",
+      "id": 1,
+      "ip": "192.168.5.2",
+      "mac": "54:e6:fd:5b:d2:60",
+      "remote_id": "",
+      "remote_id_type": "string",
+      "type": "mac"
+    }
+  ],
+  "status": "enable"
+}

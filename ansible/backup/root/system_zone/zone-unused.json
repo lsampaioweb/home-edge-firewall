@@ -2,9 +2,6 @@
   "description": "Zone for Unused interfaces",
   "interface": [
     {
-      "interface_name": "port2"
-    },
-    {
       "interface_name": "port3"
     },
     {
